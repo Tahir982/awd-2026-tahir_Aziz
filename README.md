@@ -7,7 +7,7 @@
 
 ## 👋 About Me
 
-Hello! My name is **Hassan Ahmed**, and I am a Software Engineering student with a strong interest in web development and cybersecurity. I enjoy learning new technologies, solving programming problems, and building practical projects that improve my technical skills.
+Hello! My name is Tahir Aziz, and I am a Software Engineering student with a strong interest in web development and cybersecurity. I enjoy learning new technologies, solving programming problems, and building practical projects that improve my technical skills.
 
 ---
 
